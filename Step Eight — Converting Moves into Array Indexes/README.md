@@ -1,6 +1,4 @@
-from pathlib import Path
-
-content = r'''# Chess Engine in C++ | Step 08: Converting Moves into Array Indexes
+# Chess Engine in C++ | Step 08: Converting Moves into Array Indexes
 
 ## Overview
 
